@@ -1,32 +1,28 @@
 import os
 
-ENTRY_TEXT = """Beginner-Proof Good Girl-Inspired Perfume (100 g)
-Use single-note fragrance oils, not blends.
+FINAL_TEXT = """Good Girl Inspired: Velvet Floral & Coffee (100 g)
+Bright white blooms lead, warmed by coffee and cacao over a sweet base. Use single-note fragrance oils labeled for skin use, not blends.
 
-Heart (10 g): 5 g tuberose, 5 g jasmine sambac
+Heart (10 g): 6 g tuberose, 4 g jasmine sambac
 Middle (4 g): 2 g coffee, 2 g cacao
 Base (6 g): 1 g almond, 2 g tonka bean, 3 g vanilla
 Carrier: 80 g perfumer's alcohol
-Check: Base 6 g + Middle 4 g + Heart 10 g = 20 g oils + 80 g alcohol = 100 g. (Almond stays at 1 g because it is very potent.)
+Check: Base 6 g + Middle 4 g + Heart 10 g = 20 g oils + 80 g alcohol = 100 g (20% oil). Keep almond at 1 g; it is potent.
 
-Steps:
-1. Set a clean, dry glass bottle on a scale; tare to 0.
-2. Add base oils (6 g), tare; add middle oils (4 g), tare; add heart oils (10 g).
-3. Tare again; slowly pour in 80 g perfumer's alcohol.
-4. Cap tightly, shake 20 seconds, and label with today's date.
+1. Put a 150 mL glass bottle on a scale and tare to 0 g.
+2. Add 6 g base, tare; 4 g middle, tare; 10 g heart, tare.
+3. Slowly add 80 g alcohol. Cap tightly, shake for 30 seconds, and label the date.
+4. Cure 14 days in a cool, dark spot: shake daily for 7 days, then leave undisturbed. Put a drop on paper and smell it; if it seems sharp, rest 7 more days.
 
-Cure: Keep in a dark, cool place for 14 days; shake daily for 7 days, then leave it undisturbed. Test on paper; if it smells sharp, rest 7 more days.
-
-Safety: Patch test 1 drop on the inside of your elbow for 24 hours; do not wear if the area itches or reddens. Keep away from open flame, eyes, and broken skin."""
+Safety: Patch test 1 drop inside your elbow for 24 hours; do not wear if it itches or reddens. Keep away from open flame, eyes, broken skin, and children."""
 
 
 def main():
-    output_dir = "/output"
-    os.makedirs(output_dir, exist_ok=True)
-    output_path = os.path.join(output_dir, "entry.txt")
-    with open(output_path, "w", encoding="utf-8", newline="\n") as f:
-        f.write(ENTRY_TEXT)
-    os.chmod(output_path, 0o644)
+    os.makedirs("/output", exist_ok=True)
+    path = "/output/entry.txt"
+    with open(path, "w", encoding="utf-8", newline="") as f:
+        f.write(FINAL_TEXT)
+    os.chmod(path, 0o644)
 
 
 if __name__ == "__main__":
